@@ -5,8 +5,9 @@ import {
 } from '../types';
 
 const getApiBase = (): string => {
-  if (import.meta.env.VITE_API_URL) {
-    return import.meta.env.VITE_API_URL;
+  const envUrl = (import.meta as any).env?.VITE_API_URL;
+  if (envUrl) {
+    return envUrl;
   }
   if (typeof window !== 'undefined') {
     const host = window.location.hostname;
