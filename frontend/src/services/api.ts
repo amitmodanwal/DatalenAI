@@ -5,13 +5,16 @@ import {
 } from '../types';
 
 const getApiBase = (): string => {
+  if (import.meta.env.VITE_API_URL) {
+    return import.meta.env.VITE_API_URL;
+  }
   if (typeof window !== 'undefined') {
     const host = window.location.hostname;
     if (host === 'localhost' || host === '127.0.0.1') {
       return `http://${host}:8000/api`;
     }
   }
-  return '/api';
+  return 'https://datalenai.onrender.com/api';
 };
 
 export const API_BASE = getApiBase();
