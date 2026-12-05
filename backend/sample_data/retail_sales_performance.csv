@@ -1,0 +1,21 @@
+Order_ID,Date,Product,Category,Region,Units_Sold,Unit_Price,Revenue,Customer_Rating
+ORD101,2026-01-05,Wireless Mouse,Electronics,North,24,25.00,600.00,4.6
+ORD102,2026-01-07,Mechanical Keyboard,Electronics,South,15,80.00,1200.00,4.8
+ORD103,2026-01-10,Ergonomic Chair,Furniture,West,5,220.00,1100.00,4.4
+ORD104,2026-01-12,USB-C Hub,Electronics,East,30,35.00,1050.00,4.5
+ORD105,2026-01-15,Desk Lamp,Furniture,North,18,45.00,810.00,4.2
+ORD106,2026-01-18,Noise-Cancelling Headphones,Electronics,West,12,150.00,1800.00,4.9
+ORD107,2026-01-20,Standing Desk,Furniture,East,8,350.00,2800.00,4.7
+ORD108,2026-01-22,Monitor Arm,Accessories,South,20,55.00,1100.00,4.3
+ORD109,2026-01-25,Webcam 4K,Electronics,North,14,90.00,1260.00,4.6
+ORD110,2026-01-28,Cable Organizer,Accessories,West,45,12.00,540.00,4.1
+ORD111,2026-02-02,Leather Notebook,Stationery,South,50,15.00,750.00,4.5
+ORD112,2026-02-05,Gel Pen Set,Stationery,East,60,8.00,480.00,4.3
+ORD113,2026-02-08,Wireless Mouse,Electronics,East,28,25.00,700.00,4.7
+ORD114,2026-02-12,Mechanical Keyboard,Electronics,North,22,80.00,1760.00,4.9
+ORD115,2026-02-15,Ergonomic Chair,Furniture,South,7,220.00,1540.00,4.5
+ORD116,2026-02-18,USB-C Hub,Electronics,West,35,35.00,1225.00,4.4
+ORD117,2026-02-22,Standing Desk,Furniture,North,10,350.00,3500.00,4.8
+ORD118,2026-02-25,Noise-Cancelling Headphones,Electronics,East,16,150.00,2400.00,4.9
+ORD119,2026-02-28,Monitor Arm,Accessories,North,25,55.00,1375.00,4.4
+ORD120,2026-03-02,Desk Lamp,Furniture,South,22,45.00,990.00,4.3

@@ -1,0 +1,26 @@
+Student_ID,Gender,Study_Hours_Weekly,Attendance_Pct,Math_Score,Reading_Score,Writing_Score,Parent_Education,Passed
+STU001,Female,18.5,94.0,88,85,90,Master's Degree,Yes
+STU002,Male,12.0,82.5,72,68,70,Bachelor's Degree,Yes
+STU003,Female,22.0,98.0,95,92,96,Doctorate,Yes
+STU004,Male,6.5,65.0,54,58,50,High School,No
+STU005,Male,14.0,88.0,78,74,76,Some College,Yes
+STU006,Female,9.5,75.0,62,69,65,High School,Yes
+STU007,Female,24.0,99.0,98,94,97,Master's Degree,Yes
+STU008,Male,11.5,78.0,66,64,63,Associate Degree,Yes
+STU009,Female,15.0,91.0,82,86,84,Bachelor's Degree,Yes
+STU010,Male,4.0,52.0,42,48,44,High School,No
+STU011,Female,20.0,96.0,91,89,93,Master's Degree,Yes
+STU012,Male,16.5,90.5,84,80,82,Bachelor's Degree,Yes
+STU013,Female,8.0,70.0,58,62,60,Some College,No
+STU014,Male,19.0,95.0,89,87,88,Bachelor's Degree,Yes
+STU015,Female,13.5,86.0,76,82,80,Associate Degree,Yes
+STU016,Male,21.5,97.5,94,90,92,Doctorate,Yes
+STU017,Female,10.0,76.0,68,72,70,High School,Yes
+STU018,Male,17.0,92.0,85,83,86,Master's Degree,Yes
+STU019,Female,5.0,60.0,48,55,52,High School,No
+STU020,Male,15.5,89.0,79,77,81,Bachelor's Degree,Yes
+STU021,Female,23.0,98.5,96,95,98,Master's Degree,Yes
+STU022,Male,7.5,68.0,56,60,57,Some College,No
+STU023,Female,18.0,93.0,87,88,89,Bachelor's Degree,Yes
+STU024,Male,12.5,84.0,74,71,73,Associate Degree,Yes
+STU025,Female,16.0,91.5,83,85,86,Master's Degree,Yes
